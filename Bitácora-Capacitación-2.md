@@ -1,4 +1,4 @@
-#Semana 2
+# Semana 2
 
 Esta semana el desafío fue crear nodo de ROS que se subscriba al tópico donde publica el joystick del Duckiebot, 
 Mapear al menos 2 ejex (axis) del joystick y programar que si es presionado el boton 'B', todos los movimientos en los ejes deben anularse.
