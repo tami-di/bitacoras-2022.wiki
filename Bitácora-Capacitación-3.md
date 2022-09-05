@@ -1,4 +1,8 @@
 # Semana 3
+¿Cómo enfrentaste el desafío? *¿Fueron de utilidad los conceptos vistos en clases? ¿Por qué? *¿Qué fue lo más complejo del desafío y cómo lo desarrollaste? *Si no alcanzaste a realizar todo ¿A qué se debió? ¿Qué acciones podrías realizar para enfrentar estas dificultades? *¿Qué aprendizajes obtuviste al realizar el desafío?
+
+
+
 
 Crear un nodo de ROS que se suscriba al tópico donde 
 publica el Joystick del Duckiebot y publique en el tópico de 
