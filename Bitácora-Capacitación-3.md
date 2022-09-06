@@ -1,14 +1,6 @@
 # Semana 3
-¿Cómo enfrentaste el desafío? *¿Fueron de utilidad los conceptos vistos en clases? ¿Por qué? *¿Qué fue lo más complejo del desafío y cómo lo desarrollaste? *Si no alcanzaste a realizar todo ¿A qué se debió? ¿Qué acciones podrías realizar para enfrentar estas dificultades? *¿Qué aprendizajes obtuviste al realizar el desafío?
 
+Esta semana tuvimos que crear un nodo que se subscriba al tópico donde publica el joystick, y luego publicar en el tópico de las ruedas, mapeando así, el movimiento de las ruedas lineal y angularmente. Sumado a esto, que el boton B actúe de freno. 
 
-
-
-Crear un nodo de ROS que se suscriba al tópico donde 
-publica el Joystick del Duckiebot y publique en el tópico de 
-las ruedas.
-★ En español: Mapear análogo del joystick a movimiento de 
-ruedas, tal que el robot pueda moverse hacia adelante/atrás 
-y girar.
-★ Si es presionado el botón “B”, todos los movimientos en los 
-ejes deben anularse (= 0).
+Este desafío en particular, sentí que pude entender mucho mejor el proceso de como este se realizaba gracias a la explicación paso a paso de la clase, donde se especifico que hacia y como funcionaba cada comando. 
+Esto fue de gran utilidad ya que para mi lo mas complejo era entender que hacia cada comando al crear un nodo, ahora pude entender cual es la relación entre un subscriber y un publisher. 
