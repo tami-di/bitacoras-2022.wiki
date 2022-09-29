@@ -1,0 +1,7 @@
+# Semana 6 
+
+Esta semana seguimos con conceptos de visión 3D, el desafío estuvo enfocado en implementar un detector de patos que pueda calcular la posición en 3D, a partir de lo hecho en la clase anterior. Esto, creando un nodo que se subscriba al tópico de la imagen y luego uno que publique la imagen con detección de patos para así posteriormente poder calcular la distancia. 
+Principalmente recordé y aprendí sobre algunos métodos de medición matemática en 3D usados para medir la distancia, el concepto de Contours, de mascara y como se calibran las cámaras. 
+
+En general, lo que mas nos produjo dificultades como grupo fue programar usando nuevas librerías, ya que lo que ocurre generalmente es que no sabíamos que retornaban las funciones. Sin embargo, al tener ayuda de los auxiliares y apoyarnos en el material docente pudimos avanzar en el desafío con mayor facilidad. 
+Con lo anterior en cuenta, aun con la ayuda extra, no pudimos completar todo dentro de la hora de clase ya que la clase anterior tampoco pudimos terminar dentro de la hora de clase, para un futuro quizás podría ser útil que se explique el código que haremos en conjunto en la parte teórica de la clase, mostrando paso a paso el proceso, para así entender bien que hace cada elemento del programa. 
