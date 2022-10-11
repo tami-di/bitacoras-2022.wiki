@@ -10,4 +10,4 @@ Esta semana como fuimos a la par del auxiliar viendo el código en colab, pude e
 
 
 #### Feedback 
-En general creo que este sistema de hacerlo en conjunto funciona muy bien, lo que si creo que puede mejorar es quizás ir un poco más directo a lo práctico ya que, uno se confunde y distrae en la explicación teórica.
+En general creo que este sistema de hacerlo en conjunto funciona muy bien, lo que si creo que puede mejorar es quizás ir un poco más directo a lo práctico, de esta forma uno puede aprender mediante el proceso.
